@@ -5290,6 +5290,7 @@ PS_error_validacion_dj,23162015524,2026-05-16 20:08:13,20260516,/siferesimplific
 PS_error_validacion_dj,23168371829,2026-12-21 11:38:46,20261221,/siferesimplificada/baseimponible,desktop,Windows,Chrome,2,0.0,Error Debe ingresar 2 dígitos decimales después de la coma.,SES-20261221-113835-24469
 PS_error_validacion_dj,23172057144,2026-08-01 15:28:18,20260801,/siferesimplificada/generarpago,desktop,Windows,Chrome,2,0.0,Error Debe seleccionar un medio de pago,SES-20260801-152747-35811
 PS_error_validacion_dj,23172057144,2026-12-01 00:35:08,20261201,/siferesimplificada/generarpago,desktop,Windows,Chrome,2,0.0,Error Debe seleccionar un medio de pago,SES-20261201-003428-17639
+PS_error_validacion_dj,23172057144,2027-01-01 20:12:02,20270101,/siferesimplificada/generarpago,desktop,Windows,Chrome,2,0.0,Error Debe seleccionar un medio de pago,SES-20270101-201120-82667
 PS_error_validacion_dj,23173098944,2026-11-18 11:43:00,20261118,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,2,0.0,Error Debe ingresar 2 dígitos decimales después de la coma.,SES-20261118-114207-21270
 PS_error_validacion_dj,23173098944,2026-11-18 11:43:06,20261118,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,2,0.0,Error Debe ingresar 2 dígitos decimales después de la coma.,SES-20261118-114207-21270
 PS_error_validacion_dj,23173266669,2026-05-14 12:57:12,20260514,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,2,0.0,Error El total distribuido debe ser igual a la base imponible,SES-20260514-125654-51145
@@ -10912,6 +10913,7 @@ PS_boton_continuar_0,20080089938,2026-05-18 21:03:14,20260518,/siferesimplificad
 PS_boton_continuar_0,20080089938,2026-06-15 16:52:28,20260615,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,61.0,,SES-20260615-165119-45760
 PS_boton_continuar_0,20080089938,2026-06-15 17:08:31,20260615,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20260615-170822-92323
 PS_boton_continuar_0,20080089938,2026-08-16 21:29:14,20260816,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,12.0,,SES-20260816-212859-36410
+PS_boton_continuar_0,20080196432,2027-01-01 19:47:07,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20270101-194701-86128
 PS_boton_continuar_0,20080199806,2026-08-04 07:44:35,20260804,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20260804-074424-98508
 PS_boton_continuar_0,20080199806,2026-09-13 14:50:43,20260913,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,10.0,,SES-20260913-145032-12995
 PS_boton_continuar_0,20080199806,2026-09-13 14:58:18,20260913,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,9.0,,SES-20260913-145807-39047
@@ -11432,6 +11434,7 @@ PS_boton_continuar_0,20109637077,2026-10-18 22:23:56,20261018,/siferesimplificad
 PS_boton_continuar_0,20109637077,2026-10-19 12:18:09,20261019,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,8.0,,SES-20261019-121801-95942
 PS_boton_continuar_0,20109637077,2026-12-17 17:58:31,20261217,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,6.0,,SES-20261217-175823-73904
 PS_boton_continuar_0,20109638596,2026-10-12 10:37:12,20261012,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,15.0,,SES-20261012-103634-12506
+PS_boton_continuar_0,20109679381,2027-01-01 19:52:15,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20270101-195210-60934
 PS_boton_continuar_0,20109694909,2026-11-24 18:21:36,20261124,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,9.0,,SES-20261124-182126-88450
 PS_boton_continuar_0,20109762238,2026-12-15 14:45:14,20261215,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261215-144511-37988
 PS_boton_continuar_0,20109893251,2026-08-12 11:40:41,20260812,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20260812-114027-17026
@@ -12106,6 +12109,7 @@ PS_boton_continuar_0,20127517631,2026-10-15 22:34:29,20261015,/siferesimplificad
 PS_boton_continuar_0,20127517631,2026-11-13 12:23:34,20261113,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,5.0,,SES-20261113-122327-82038
 PS_boton_continuar_0,20127517631,2026-12-14 12:02:17,20261214,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,7.0,,SES-20261214-120210-48992
 PS_boton_continuar_0,20127534870,2026-12-15 22:54:05,20261215,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261215-225401-81075
+PS_boton_continuar_0,20127957135,2027-01-01 19:56:52,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20270101-195650-63981
 PS_boton_continuar_0,20128130765,2026-11-16 17:11:45,20261116,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,3.0,,SES-20261116-171139-62774
 PS_boton_continuar_0,20128130765,2026-12-15 12:52:03,20261215,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,1.0,,SES-20261215-125158-51640
 PS_boton_continuar_0,20128229192,2026-08-10 07:21:38,20260810,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20260810-072128-40477
@@ -12439,6 +12443,7 @@ PS_boton_continuar_0,20137119847,2026-09-14 17:13:44,20260914,/siferesimplificad
 PS_boton_continuar_0,20137119847,2026-10-06 10:43:45,20261006,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,1.0,,SES-20261006-104343-76245
 PS_boton_continuar_0,20137119847,2026-11-13 16:34:26,20261113,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,0.0,,SES-20261113-163423-34924
 PS_boton_continuar_0,20137119847,2026-12-10 18:08:49,20261210,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,16.0,,SES-20261210-180831-25524
+PS_boton_continuar_0,20137119847,2027-01-01 16:08:43,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,1.0,,SES-20270101-160841-58125
 PS_boton_continuar_0,20137209765,2026-11-12 22:59:10,20261112,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20261112-225907-98999
 PS_boton_continuar_0,20137209765,2026-12-10 16:18:19,20261210,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,5.0,,SES-20261210-161811-87637
 PS_boton_continuar_0,20137396670,2026-12-12 10:54:42,20261212,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,8.0,,SES-20261212-105432-21814
@@ -22739,6 +22744,7 @@ PS_boton_continuar_0,23171784743,2026-12-11 11:47:09,20261211,/siferesimplificad
 PS_boton_continuar_0,23172057144,2026-08-01 15:27:50,20260801,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20260801-152747-35811
 PS_boton_continuar_0,23172057144,2026-11-01 19:33:07,20261101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261101-193253-18741
 PS_boton_continuar_0,23172057144,2026-12-01 00:34:32,20261201,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,3.0,,SES-20261201-003428-17639
+PS_boton_continuar_0,23172057144,2027-01-01 20:11:28,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,8.0,,SES-20270101-201120-82667
 PS_boton_continuar_0,23173098944,2026-11-18 11:42:14,20261118,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,5.0,,SES-20261118-114207-21270
 PS_boton_continuar_0,23173098944,2026-12-15 11:29:40,20261215,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,0.0,,SES-20261215-112934-59631
 PS_boton_continuar_0,23173158149,2026-11-15 18:43:46,20261115,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261115-184344-12872
@@ -28268,6 +28274,7 @@ PS_boton_continuar_0,27208851212,2026-06-15 17:44:39,20260615,/siferesimplificad
 PS_boton_continuar_0,27208851212,2026-10-14 11:50:46,20261014,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,10.0,,SES-20261014-115029-80544
 PS_boton_continuar_0,27208914958,2026-11-08 14:38:11,20261108,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,10.0,,SES-20261108-143714-21916
 PS_boton_continuar_0,27208914958,2026-12-06 19:04:31,20261206,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,13.0,,SES-20261206-190402-32342
+PS_boton_continuar_0,27208914958,2027-01-01 16:47:56,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,4.0,,SES-20270101-164739-52660
 PS_boton_continuar_0,27209117415,2026-11-04 15:03:27,20261104,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,11.0,,SES-20261104-150315-12353
 PS_boton_continuar_0,27209117415,2026-12-07 20:40:58,20261207,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,7.0,,SES-20261207-204050-69230
 PS_boton_continuar_0,27209232893,2026-06-15 12:45:28,20260615,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,18.0,,SES-20260615-124509-18835
@@ -30145,6 +30152,7 @@ PS_boton_continuar_0,27271562484,2026-11-04 20:52:00,20261104,/siferesimplificad
 PS_boton_continuar_0,27271562484,2026-12-03 11:55:51,20261203,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,9.0,,SES-20261203-115538-10212
 PS_boton_continuar_0,27271674711,2026-11-02 13:44:48,20261102,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261102-134444-84040
 PS_boton_continuar_0,27271674711,2026-12-01 13:14:56,20261201,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20261201-131452-99587
+PS_boton_continuar_0,27271674711,2027-01-01 14:06:51,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,11.0,,SES-20270101-140636-24363
 PS_boton_continuar_0,27271827518,2026-12-02 13:21:17,20261202,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20261202-132115-11007
 PS_boton_continuar_0,27271916227,2026-11-05 17:43:13,20261105,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261105-174312-18423
 PS_boton_continuar_0,27271916227,2026-12-14 06:02:53,20261214,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261214-060251-72395
@@ -32641,6 +32649,8 @@ PS_boton_continuar_0,27400198166,2026-12-10 12:22:00,20261210,/siferesimplificad
 PS_boton_continuar_0,27400205863,2026-11-02 14:30:38,20261102,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,11.0,,SES-20261102-143026-61827
 PS_boton_continuar_0,27400205863,2026-11-02 14:32:09,20261102,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,5.0,,SES-20261102-143026-61827
 PS_boton_continuar_0,27400205863,2026-12-02 14:30:16,20261202,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,83.0,,SES-20261202-142851-31488
+PS_boton_continuar_0,27400205863,2027-01-01 20:18:19,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,7.0,,SES-20270101-201811-87336
+PS_boton_continuar_0,27400205863,2027-01-01 20:19:03,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20270101-201811-87336
 PS_boton_continuar_0,27400215249,2026-11-14 12:17:47,20261114,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,52.0,,SES-20261114-121631-38404
 PS_boton_continuar_0,27400215249,2026-11-14 12:19:12,20261114,/siferesimplificada/datosnivelpais,desktop,Windows,Edge,1,55.0,,SES-20261114-121631-38404
 PS_boton_continuar_0,27400454189,2026-09-09 10:12:14,20260909,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,8.0,,SES-20260909-101205-61321
@@ -32828,6 +32838,7 @@ PS_boton_continuar_0,27424184433,2026-09-03 12:08:20,20260903,/siferesimplificad
 PS_boton_continuar_0,27424184433,2026-10-03 15:05:07,20261003,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261003-150504-12810
 PS_boton_continuar_0,27424184433,2026-11-01 16:19:06,20261101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20261101-161902-32410
 PS_boton_continuar_0,27424184433,2026-12-02 11:47:03,20261202,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261202-114701-36469
+PS_boton_continuar_0,27424184433,2027-01-01 15:54:19,20270101,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20270101-155250-99630
 PS_boton_continuar_0,27424278012,2026-11-11 20:07:18,20261111,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,11.0,,SES-20261111-200659-30677
 PS_boton_continuar_0,27424278012,2026-12-15 15:23:20,20261215,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261215-152316-75989
 PS_boton_continuar_0,27425165319,2026-09-22 08:34:02,20260922,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,15.0,,SES-20260922-083346-95079
@@ -32876,6 +32887,7 @@ PS_boton_continuar_0,27431418326,2026-12-05 23:50:04,20261205,/siferesimplificad
 PS_boton_continuar_0,27431559965,2026-11-02 22:11:34,20261102,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,10.0,,SES-20261102-220751-22614
 PS_boton_continuar_0,27431559965,2026-11-02 22:12:13,20261102,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,15.0,,SES-20261102-220751-22614
 PS_boton_continuar_0,27431559965,2026-12-01 08:34:19,20261201,/siferesimplificada/datosnivelpais,mobile,Android,Chrome,1,6.0,,SES-20261201-083247-81972
+PS_boton_continuar_0,27431559965,2027-01-01 16:51:09,20270101,/siferesimplificada/datosnivelpais,mobile,Android,Chrome,1,19.0,,SES-20270101-165050-62280
 PS_boton_continuar_0,27431754806,2026-12-29 11:54:15,20261229,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,1.0,,SES-20261229-115412-19533
 PS_boton_continuar_0,27431806407,2026-12-18 09:54:09,20261218,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,0.0,,SES-20261218-095347-56289
 PS_boton_continuar_0,27431817492,2026-10-31 11:17:51,20261031,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,11.0,,SES-20261031-111740-31030
@@ -46598,6 +46610,7 @@ PS_boton_continuar_1,20080089938,2026-05-18 21:03:36,20260518,/siferesimplificad
 PS_boton_continuar_1,20080089938,2026-06-15 16:52:42,20260615,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,11.0,,SES-20260615-165119-45760
 PS_boton_continuar_1,20080089938,2026-06-15 17:08:32,20260615,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20260615-170822-92323
 PS_boton_continuar_1,20080089938,2026-08-16 21:29:23,20260816,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,5.0,,SES-20260816-212859-36410
+PS_boton_continuar_1,20080196432,2027-01-01 19:47:17,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,8.0,,SES-20270101-194701-86128
 PS_boton_continuar_1,20080199806,2026-08-04 07:44:47,20260804,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,11.0,,SES-20260804-074424-98508
 PS_boton_continuar_1,20080199806,2026-09-13 14:50:56,20260913,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,11.0,,SES-20260913-145032-12995
 PS_boton_continuar_1,20080199806,2026-09-13 14:58:20,20260913,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20260913-145807-39047
@@ -47138,6 +47151,7 @@ PS_boton_continuar_1,20109637077,2026-10-19 12:18:26,20261019,/siferesimplificad
 PS_boton_continuar_1,20109637077,2026-12-17 17:58:37,20261217,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,5.0,,SES-20261217-175823-73904
 PS_boton_continuar_1,20109637077,2026-12-17 17:58:57,20261217,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,7.0,,SES-20261217-175823-73904
 PS_boton_continuar_1,20109638596,2026-10-12 10:37:16,20261012,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,2.0,,SES-20261012-103634-12506
+PS_boton_continuar_1,20109679381,2027-01-01 19:52:18,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,2.0,,SES-20270101-195210-60934
 PS_boton_continuar_1,20109694909,2026-11-24 18:22:08,20261124,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,22.0,,SES-20261124-182126-88450
 PS_boton_continuar_1,20109762238,2026-12-15 14:45:43,20261215,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,28.0,,SES-20261215-144511-37988
 PS_boton_continuar_1,20109893251,2026-08-12 11:40:42,20260812,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20260812-114027-17026
@@ -47838,6 +47852,7 @@ PS_boton_continuar_1,20127517631,2026-10-15 22:34:36,20261015,/siferesimplificad
 PS_boton_continuar_1,20127517631,2026-11-13 12:23:44,20261113,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,8.0,,SES-20261113-122327-82038
 PS_boton_continuar_1,20127517631,2026-12-14 12:02:45,20261214,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,8.0,,SES-20261214-120210-48992
 PS_boton_continuar_1,20127534870,2026-12-15 22:54:13,20261215,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,6.0,,SES-20261215-225401-81075
+PS_boton_continuar_1,20127957135,2027-01-01 19:56:55,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20270101-195650-63981
 PS_boton_continuar_1,20128130765,2026-11-16 17:11:58,20261116,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,11.0,,SES-20261116-171139-62774
 PS_boton_continuar_1,20128130765,2026-12-15 12:52:05,20261215,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,1,1.0,,SES-20261215-125158-51640
 PS_boton_continuar_1,20128229192,2026-08-10 07:22:01,20260810,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,21.0,,SES-20260810-072128-40477
@@ -48179,6 +48194,7 @@ PS_boton_continuar_1,20137119847,2026-09-14 17:13:49,20260914,/siferesimplificad
 PS_boton_continuar_1,20137119847,2026-10-06 10:43:51,20261006,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,3.0,,SES-20261006-104343-76245
 PS_boton_continuar_1,20137119847,2026-11-13 16:34:32,20261113,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,3.0,,SES-20261113-163423-34924
 PS_boton_continuar_1,20137119847,2026-12-10 18:08:57,20261210,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,3.0,,SES-20261210-180831-25524
+PS_boton_continuar_1,20137119847,2027-01-01 16:08:49,20270101,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,4.0,,SES-20270101-160841-58125
 PS_boton_continuar_1,20137209765,2026-11-12 22:59:12,20261112,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261112-225907-98999
 PS_boton_continuar_1,20137209765,2026-12-10 16:21:58,20261210,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,218.0,,SES-20261210-161811-87637
 PS_boton_continuar_1,20137396670,2026-12-12 10:54:47,20261212,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,4.0,,SES-20261212-105432-21814
@@ -58964,6 +58980,7 @@ PS_boton_continuar_1,23171784743,2026-12-11 11:47:10,20261211,/siferesimplificad
 PS_boton_continuar_1,23172057144,2026-08-01 15:27:56,20260801,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,4.0,,SES-20260801-152747-35811
 PS_boton_continuar_1,23172057144,2026-11-01 19:33:16,20261101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,6.0,,SES-20261101-193253-18741
 PS_boton_continuar_1,23172057144,2026-12-01 00:34:50,20261201,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,14.0,,SES-20261201-003428-17639
+PS_boton_continuar_1,23172057144,2027-01-01 20:11:34,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,3.0,,SES-20270101-201120-82667
 PS_boton_continuar_1,23173098944,2026-11-18 11:43:00,20261118,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,1,35.0,,SES-20261118-114207-21270
 PS_boton_continuar_1,23173098944,2026-11-18 11:43:06,20261118,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,1,6.0,,SES-20261118-114207-21270
 PS_boton_continuar_1,23173098944,2026-11-18 11:43:14,20261118,/siferesimplificada/baseimponibledetalle,desktop,Windows,Edge,1,7.0,,SES-20261118-114207-21270
@@ -64652,6 +64669,7 @@ PS_boton_continuar_1,27208851212,2026-06-15 17:44:53,20260615,/siferesimplificad
 PS_boton_continuar_1,27208851212,2026-10-14 11:50:50,20261014,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,2.0,,SES-20261014-115029-80544
 PS_boton_continuar_1,27208914958,2026-11-08 14:38:40,20261108,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,28.0,,SES-20261108-143714-21916
 PS_boton_continuar_1,27208914958,2026-12-06 19:04:45,20261206,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,12.0,,SES-20261206-190402-32342
+PS_boton_continuar_1,27208914958,2027-01-01 16:48:12,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,11.0,,SES-20270101-164739-52660
 PS_boton_continuar_1,27209117415,2026-11-04 15:03:34,20261104,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,6.0,,SES-20261104-150315-12353
 PS_boton_continuar_1,27209117415,2026-12-07 20:41:04,20261207,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,5.0,,SES-20261207-204050-69230
 PS_boton_continuar_1,27209232893,2026-06-15 12:47:42,20260615,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,12.0,,SES-20260615-124509-18835
@@ -66577,6 +66595,7 @@ PS_boton_continuar_1,27271562484,2026-10-12 21:54:47,20261012,/siferesimplificad
 PS_boton_continuar_1,27271562484,2026-11-04 20:52:05,20261104,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,3.0,,SES-20261104-205149-63666
 PS_boton_continuar_1,27271674711,2026-11-02 13:44:52,20261102,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,3.0,,SES-20261102-134444-84040
 PS_boton_continuar_1,27271674711,2026-12-01 13:14:59,20261201,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,2.0,,SES-20261201-131452-99587
+PS_boton_continuar_1,27271674711,2027-01-01 14:06:54,20270101,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,1.0,,SES-20270101-140636-24363
 PS_boton_continuar_1,27271827518,2026-12-02 13:21:19,20261202,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20261202-132115-11007
 PS_boton_continuar_1,27271916227,2026-11-05 17:43:14,20261105,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261105-174312-18423
 PS_boton_continuar_1,27271916227,2026-12-14 06:02:54,20261214,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261214-060251-72395
@@ -69216,6 +69235,8 @@ PS_boton_continuar_1,27400198166,2026-12-10 12:22:32,20261210,/siferesimplificad
 PS_boton_continuar_1,27400205863,2026-11-02 14:30:59,20261102,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,16.0,,SES-20261102-143026-61827
 PS_boton_continuar_1,27400205863,2026-11-02 14:32:10,20261102,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_1,27400205863,2026-12-02 14:31:03,20261202,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,19.0,,SES-20261202-142851-31488
+PS_boton_continuar_1,27400205863,2027-01-01 20:18:30,20270101,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,7.0,,SES-20270101-201811-87336
+PS_boton_continuar_1,27400205863,2027-01-01 20:19:04,20270101,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20270101-201811-87336
 PS_boton_continuar_1,27400215249,2026-11-14 12:17:56,20261114,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,8.0,,SES-20261114-121631-38404
 PS_boton_continuar_1,27400215249,2026-11-14 12:19:19,20261114,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,5.0,,SES-20261114-121631-38404
 PS_boton_continuar_1,27400454189,2026-09-09 10:12:32,20260909,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,17.0,,SES-20260909-101205-61321
@@ -69412,6 +69433,7 @@ PS_boton_continuar_1,27424184433,2026-09-03 12:08:24,20260903,/siferesimplificad
 PS_boton_continuar_1,27424184433,2026-10-03 15:05:10,20261003,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20261003-150504-12810
 PS_boton_continuar_1,27424184433,2026-11-01 16:19:09,20261101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20261101-161902-32410
 PS_boton_continuar_1,27424184433,2026-12-02 11:47:05,20261202,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20261202-114701-36469
+PS_boton_continuar_1,27424184433,2027-01-01 15:54:22,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20270101-155250-99630
 PS_boton_continuar_1,27424278012,2026-11-11 20:08:00,20261111,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,25.0,,SES-20261111-200659-30677
 PS_boton_continuar_1,27424278012,2026-12-15 15:23:41,20261215,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,13.0,,SES-20261215-152316-75989
 PS_boton_continuar_1,27424278012,2026-12-15 15:23:47,20261215,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261215-152316-75989
@@ -69464,6 +69486,7 @@ PS_boton_continuar_1,27431418326,2026-12-05 23:50:09,20261205,/siferesimplificad
 PS_boton_continuar_1,27431559965,2026-11-02 22:11:41,20261102,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,5.0,,SES-20261102-220751-22614
 PS_boton_continuar_1,27431559965,2026-11-02 22:12:14,20261102,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261102-220751-22614
 PS_boton_continuar_1,27431559965,2026-12-01 08:35:43,20261201,/siferesimplificada/baseimponibledetalle,mobile,Android,Chrome,1,21.0,,SES-20261201-083247-81972
+PS_boton_continuar_1,27431559965,2027-01-01 16:54:26,20270101,/siferesimplificada/baseimponibledetalle,mobile,Android,Chrome,1,52.0,,SES-20270101-165050-62280
 PS_boton_continuar_1,27431754806,2026-12-29 11:54:24,20261229,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,7.0,,SES-20261229-115412-19533
 PS_boton_continuar_1,27431806407,2026-12-18 09:54:11,20261218,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,1.0,,SES-20261218-095347-56289
 PS_boton_continuar_1,27431817492,2026-10-31 11:17:59,20261031,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,7.0,,SES-20261031-111740-31030
@@ -83543,6 +83566,7 @@ PS_boton_continuar_2,20080089938,2026-05-18 21:03:38,20260518,/siferesimplificad
 PS_boton_continuar_2,20080089938,2026-06-15 16:52:45,20260615,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20260615-165119-45760
 PS_boton_continuar_2,20080089938,2026-06-15 17:08:35,20260615,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20260615-170822-92323
 PS_boton_continuar_2,20080089938,2026-08-16 21:29:29,20260816,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,5.0,,SES-20260816-212859-36410
+PS_boton_continuar_2,20080196432,2027-01-01 19:47:34,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,16.0,,SES-20270101-194701-86128
 PS_boton_continuar_2,20080199806,2026-08-04 07:44:54,20260804,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,6.0,,SES-20260804-074424-98508
 PS_boton_continuar_2,20080199806,2026-09-13 14:51:11,20260913,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,8.0,,SES-20260913-145032-12995
 PS_boton_continuar_2,20080199806,2026-09-13 14:58:24,20260913,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20260913-145807-39047
@@ -84043,6 +84067,7 @@ PS_boton_continuar_2,20109637077,2026-10-18 22:24:01,20261018,/siferesimplificad
 PS_boton_continuar_2,20109637077,2026-10-19 12:18:36,20261019,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,8.0,,SES-20261019-121801-95942
 PS_boton_continuar_2,20109637077,2026-12-17 17:59:02,20261217,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261217-175823-73904
 PS_boton_continuar_2,20109638596,2026-10-12 10:37:20,20261012,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261012-103634-12506
+PS_boton_continuar_2,20109679381,2027-01-01 19:52:22,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20270101-195210-60934
 PS_boton_continuar_2,20109694909,2026-11-24 18:22:16,20261124,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,7.0,,SES-20261124-182126-88450
 PS_boton_continuar_2,20109762238,2026-12-15 14:45:46,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261215-144511-37988
 PS_boton_continuar_2,20109893251,2026-08-12 11:40:44,20260812,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20260812-114027-17026
@@ -84694,6 +84719,7 @@ PS_boton_continuar_2,20127517631,2026-10-15 22:34:41,20261015,/siferesimplificad
 PS_boton_continuar_2,20127517631,2026-11-13 12:23:52,20261113,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,7.0,,SES-20261113-122327-82038
 PS_boton_continuar_2,20127517631,2026-12-14 12:02:48,20261214,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,2.0,,SES-20261214-120210-48992
 PS_boton_continuar_2,20127534870,2026-12-15 22:54:15,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261215-225401-81075
+PS_boton_continuar_2,20127957135,2027-01-01 19:57:09,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,12.0,,SES-20270101-195650-63981
 PS_boton_continuar_2,20128130765,2026-11-16 17:12:12,20261116,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,7.0,,SES-20261116-171139-62774
 PS_boton_continuar_2,20128130765,2026-12-15 12:52:09,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,2.0,,SES-20261215-125158-51640
 PS_boton_continuar_2,20128229192,2026-08-10 07:22:11,20260810,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,8.0,,SES-20260810-072128-40477
@@ -85018,6 +85044,7 @@ PS_boton_continuar_2,20137119847,2026-09-14 17:13:52,20260914,/siferesimplificad
 PS_boton_continuar_2,20137119847,2026-10-06 10:43:55,20261006,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,2.0,,SES-20261006-104343-76245
 PS_boton_continuar_2,20137119847,2026-11-13 16:34:34,20261113,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,0.0,,SES-20261113-163423-34924
 PS_boton_continuar_2,20137119847,2026-12-10 18:09:07,20261210,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,9.0,,SES-20261210-180831-25524
+PS_boton_continuar_2,20137119847,2027-01-01 16:08:51,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,0.0,,SES-20270101-160841-58125
 PS_boton_continuar_2,20137209765,2026-11-12 22:59:25,20261112,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261112-225907-98999
 PS_boton_continuar_2,20137209765,2026-12-10 16:22:00,20261210,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261210-161811-87637
 PS_boton_continuar_2,20137396670,2026-12-12 10:54:52,20261212,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,4.0,,SES-20261212-105432-21814
@@ -95020,6 +95047,7 @@ PS_boton_continuar_2,23171784743,2026-12-11 11:47:12,20261211,/siferesimplificad
 PS_boton_continuar_2,23172057144,2026-08-01 15:28:00,20260801,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20260801-152747-35811
 PS_boton_continuar_2,23172057144,2026-11-01 19:33:23,20261101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,5.0,,SES-20261101-193253-18741
 PS_boton_continuar_2,23172057144,2026-12-01 00:34:54,20261201,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261201-003428-17639
+PS_boton_continuar_2,23172057144,2027-01-01 20:11:38,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20270101-201120-82667
 PS_boton_continuar_2,23173098944,2026-11-18 11:43:29,20261118,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,13.0,,SES-20261118-114207-21270
 PS_boton_continuar_2,23173098944,2026-12-15 11:30:30,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,6.0,,SES-20261215-112934-59631
 PS_boton_continuar_2,23173158149,2026-11-15 18:43:51,20261115,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261115-184344-12872
@@ -100428,6 +100456,7 @@ PS_boton_continuar_2,27208458693,2026-12-14 13:35:38,20261214,/siferesimplificad
 PS_boton_continuar_2,27208851212,2026-10-14 11:50:55,20261014,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261014-115029-80544
 PS_boton_continuar_2,27208914958,2026-11-08 14:39:06,20261108,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,24.0,,SES-20261108-143714-21916
 PS_boton_continuar_2,27208914958,2026-12-06 19:04:55,20261206,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,8.0,,SES-20261206-190402-32342
+PS_boton_continuar_2,27208914958,2027-01-01 16:48:27,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,13.0,,SES-20270101-164739-52660
 PS_boton_continuar_2,27209117415,2026-11-04 15:03:46,20261104,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,10.0,,SES-20261104-150315-12353
 PS_boton_continuar_2,27209117415,2026-12-07 20:41:22,20261207,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,16.0,,SES-20261207-204050-69230
 PS_boton_continuar_2,27209232893,2026-06-15 12:48:09,20260615,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20260615-124509-18835
@@ -102243,6 +102272,7 @@ PS_boton_continuar_2,27271562484,2026-10-12 21:55:01,20261012,/siferesimplificad
 PS_boton_continuar_2,27271562484,2026-11-04 20:52:18,20261104,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,7.0,,SES-20261104-205149-63666
 PS_boton_continuar_2,27271674711,2026-11-02 13:44:54,20261102,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261102-134444-84040
 PS_boton_continuar_2,27271674711,2026-12-01 13:15:02,20261201,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261201-131452-99587
+PS_boton_continuar_2,27271674711,2027-01-01 14:06:57,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20270101-140636-24363
 PS_boton_continuar_2,27271827518,2026-12-02 13:21:21,20261202,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261202-132115-11007
 PS_boton_continuar_2,27271916227,2026-11-05 17:43:16,20261105,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261105-174312-18423
 PS_boton_continuar_2,27271916227,2026-12-14 06:02:55,20261214,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261214-060251-72395
@@ -104658,6 +104688,8 @@ PS_boton_continuar_2,27400198166,2026-12-10 12:22:47,20261210,/siferesimplificad
 PS_boton_continuar_2,27400205863,2026-11-02 14:31:06,20261102,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,3.0,,SES-20261102-143026-61827
 PS_boton_continuar_2,27400205863,2026-11-02 14:32:11,20261102,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_2,27400205863,2026-12-02 14:31:31,20261202,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261202-142851-31488
+PS_boton_continuar_2,27400205863,2027-01-01 20:18:37,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,6.0,,SES-20270101-201811-87336
+PS_boton_continuar_2,27400205863,2027-01-01 20:19:05,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20270101-201811-87336
 PS_boton_continuar_2,27400215249,2026-11-14 12:19:34,20261114,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,14.0,,SES-20261114-121631-38404
 PS_boton_continuar_2,27400454189,2026-09-09 10:12:42,20260909,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,8.0,,SES-20260909-101205-61321
 PS_boton_continuar_2,27400454189,2026-10-13 10:26:30,20261013,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261013-102605-49042
@@ -104832,6 +104864,7 @@ PS_boton_continuar_2,27424184433,2026-09-03 12:08:27,20260903,/siferesimplificad
 PS_boton_continuar_2,27424184433,2026-10-03 15:05:16,20261003,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,4.0,,SES-20261003-150504-12810
 PS_boton_continuar_2,27424184433,2026-11-01 16:19:12,20261101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261101-161902-32410
 PS_boton_continuar_2,27424184433,2026-12-02 11:47:09,20261202,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,2.0,,SES-20261202-114701-36469
+PS_boton_continuar_2,27424184433,2027-01-01 15:54:25,20270101,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,2.0,,SES-20270101-155250-99630
 PS_boton_continuar_2,27424278012,2026-11-11 20:08:11,20261111,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,9.0,,SES-20261111-200659-30677
 PS_boton_continuar_2,27424278012,2026-12-15 15:23:42,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261215-152316-75989
 PS_boton_continuar_2,27424278012,2026-12-15 15:23:49,20261215,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,0.0,,SES-20261215-152316-75989
@@ -104878,6 +104911,7 @@ PS_boton_continuar_2,27431418326,2026-11-08 13:25:13,20261108,/siferesimplificad
 PS_boton_continuar_2,27431418326,2026-12-05 23:50:11,20261205,/siferesimplificada/datosfacturacion,desktop,Windows,Edge,1,0.0,,SES-20261205-235001-87970
 PS_boton_continuar_2,27431559965,2026-11-02 22:12:17,20261102,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261102-220751-22614
 PS_boton_continuar_2,27431559965,2026-12-01 08:36:31,20261201,/siferesimplificada/datosfacturacion,mobile,Android,Chrome,1,15.0,,SES-20261201-083247-81972
+PS_boton_continuar_2,27431559965,2027-01-01 16:54:33,20270101,/siferesimplificada/datosfacturacion,mobile,Android,Chrome,1,5.0,,SES-20270101-165050-62280
 PS_boton_continuar_2,27431754806,2026-12-29 11:54:26,20261229,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,1.0,,SES-20261229-115412-19533
 PS_boton_continuar_2,27431806407,2026-12-18 09:54:20,20261218,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,5.0,,SES-20261218-095347-56289
 PS_boton_continuar_2,27431817492,2026-10-31 11:18:05,20261031,/siferesimplificada/datosfacturacion,desktop,Windows,Chrome,1,5.0,,SES-20261031-111740-31030
@@ -117925,6 +117959,7 @@ PS_boton_continuar_3,20079815528,2026-08-13 13:43:02,20260813,/siferesimplificad
 PS_boton_continuar_3,20080089938,2026-05-18 21:03:48,20260518,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,8.0,,SES-20260518-210304-25410
 PS_boton_continuar_3,20080089938,2026-06-15 17:08:54,20260615,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20260615-170822-92323
 PS_boton_continuar_3,20080089938,2026-08-16 21:29:31,20260816,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20260816-212859-36410
+PS_boton_continuar_3,20080196432,2027-01-01 19:47:42,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,7.0,,SES-20270101-194701-86128
 PS_boton_continuar_3,20080199806,2026-08-04 07:45:07,20260804,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,11.0,,SES-20260804-074424-98508
 PS_boton_continuar_3,20080199806,2026-09-13 14:51:21,20260913,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,8.0,,SES-20260913-145032-12995
 PS_boton_continuar_3,20080199806,2026-09-13 14:58:30,20260913,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,4.0,,SES-20260913-145807-39047
@@ -118433,6 +118468,7 @@ PS_boton_continuar_3,20109637077,2026-10-18 22:24:06,20261018,/siferesimplificad
 PS_boton_continuar_3,20109637077,2026-10-19 12:18:40,20261019,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,3.0,,SES-20261019-121801-95942
 PS_boton_continuar_3,20109637077,2026-12-17 17:59:09,20261217,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261217-175823-73904
 PS_boton_continuar_3,20109638596,2026-10-12 10:37:24,20261012,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261012-103634-12506
+PS_boton_continuar_3,20109679381,2027-01-01 19:52:24,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20270101-195210-60934
 PS_boton_continuar_3,20109694909,2026-11-24 18:22:20,20261124,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261124-182126-88450
 PS_boton_continuar_3,20109762238,2026-12-15 14:45:50,20261215,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261215-144511-37988
 PS_boton_continuar_3,20109893251,2026-08-12 11:40:46,20260812,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20260812-114027-17026
@@ -119080,6 +119116,7 @@ PS_boton_continuar_3,20127517631,2026-10-15 22:34:43,20261015,/siferesimplificad
 PS_boton_continuar_3,20127517631,2026-11-13 12:24:00,20261113,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,6.0,,SES-20261113-122327-82038
 PS_boton_continuar_3,20127517631,2026-12-14 12:02:52,20261214,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261214-120210-48992
 PS_boton_continuar_3,20127534870,2026-12-15 22:54:18,20261215,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261215-225401-81075
+PS_boton_continuar_3,20127957135,2027-01-01 19:57:11,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20270101-195650-63981
 PS_boton_continuar_3,20128130765,2026-11-16 17:12:14,20261116,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261116-171139-62774
 PS_boton_continuar_3,20128130765,2026-12-15 12:52:11,20261215,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,0.0,,SES-20261215-125158-51640
 PS_boton_continuar_3,20128229192,2026-08-10 07:23:01,20260810,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,49.0,,SES-20260810-072128-40477
@@ -119396,6 +119433,7 @@ PS_boton_continuar_3,20137119847,2026-09-14 17:14:24,20260914,/siferesimplificad
 PS_boton_continuar_3,20137119847,2026-10-06 10:43:58,20261006,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,2.0,,SES-20261006-104343-76245
 PS_boton_continuar_3,20137119847,2026-11-13 16:34:38,20261113,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,2.0,,SES-20261113-163423-34924
 PS_boton_continuar_3,20137119847,2026-12-10 18:09:11,20261210,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,3.0,,SES-20261210-180831-25524
+PS_boton_continuar_3,20137119847,2027-01-01 16:08:55,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,3.0,,SES-20270101-160841-58125
 PS_boton_continuar_3,20137209765,2026-11-12 22:59:27,20261112,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261112-225907-98999
 PS_boton_continuar_3,20137209765,2026-12-10 16:22:02,20261210,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20261210-161811-87637
 PS_boton_continuar_3,20137396670,2026-12-12 10:55:24,20261212,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,3.0,,SES-20261212-105432-21814
@@ -134697,6 +134735,7 @@ PS_boton_continuar_3,27208458693,2026-12-14 13:35:45,20261214,/siferesimplificad
 PS_boton_continuar_3,27208851212,2026-10-14 11:51:03,20261014,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,7.0,,SES-20261014-115029-80544
 PS_boton_continuar_3,27208914958,2026-11-08 14:40:03,20261108,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,9.0,,SES-20261108-143714-21916
 PS_boton_continuar_3,27208914958,2026-12-06 19:05:09,20261206,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,13.0,,SES-20261206-190402-32342
+PS_boton_continuar_3,27208914958,2027-01-01 16:49:00,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,28.0,,SES-20270101-164739-52660
 PS_boton_continuar_3,27209117415,2026-11-04 15:03:53,20261104,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,6.0,,SES-20261104-150315-12353
 PS_boton_continuar_3,27209117415,2026-12-07 20:41:24,20261207,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20261207-204050-69230
 PS_boton_continuar_3,27209232893,2026-06-15 12:48:16,20260615,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,6.0,,SES-20260615-124509-18835
@@ -136521,6 +136560,7 @@ PS_boton_continuar_3,27271562484,2026-10-12 21:55:04,20261012,/siferesimplificad
 PS_boton_continuar_3,27271562484,2026-11-04 20:52:21,20261104,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20261104-205149-63666
 PS_boton_continuar_3,27271674711,2026-11-02 13:44:55,20261102,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261102-134444-84040
 PS_boton_continuar_3,27271674711,2026-12-01 13:15:04,20261201,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261201-131452-99587
+PS_boton_continuar_3,27271674711,2027-01-01 14:06:58,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20270101-140636-24363
 PS_boton_continuar_3,27271827518,2026-12-02 13:21:25,20261202,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261202-132115-11007
 PS_boton_continuar_3,27271916227,2026-11-05 17:43:18,20261105,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261105-174312-18423
 PS_boton_continuar_3,27271916227,2026-12-14 06:03:01,20261214,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,4.0,,SES-20261214-060251-72395
@@ -138912,6 +138952,8 @@ PS_boton_continuar_3,27400198166,2026-12-10 12:22:50,20261210,/siferesimplificad
 PS_boton_continuar_3,27400205863,2026-11-02 14:31:22,20261102,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,4.0,,SES-20261102-143026-61827
 PS_boton_continuar_3,27400205863,2026-11-02 14:32:12,20261102,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_3,27400205863,2026-12-02 14:31:39,20261202,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261202-142851-31488
+PS_boton_continuar_3,27400205863,2027-01-01 20:18:42,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,3.0,,SES-20270101-201811-87336
+PS_boton_continuar_3,27400205863,2027-01-01 20:19:06,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20270101-201811-87336
 PS_boton_continuar_3,27400215249,2026-11-14 12:19:47,20261114,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,11.0,,SES-20261114-121631-38404
 PS_boton_continuar_3,27400454189,2026-09-09 10:12:47,20260909,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,4.0,,SES-20260909-101205-61321
 PS_boton_continuar_3,27400454189,2026-10-13 10:26:34,20261013,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,3.0,,SES-20261013-102605-49042
@@ -139080,6 +139122,7 @@ PS_boton_continuar_3,27424184433,2026-09-03 12:08:29,20260903,/siferesimplificad
 PS_boton_continuar_3,27424184433,2026-10-03 15:05:19,20261003,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261003-150504-12810
 PS_boton_continuar_3,27424184433,2026-11-01 16:19:14,20261101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261101-161902-32410
 PS_boton_continuar_3,27424184433,2026-12-02 11:47:10,20261202,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261202-114701-36469
+PS_boton_continuar_3,27424184433,2027-01-01 15:54:28,20270101,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20270101-155250-99630
 PS_boton_continuar_3,27424278012,2026-11-11 20:08:47,20261111,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,29.0,,SES-20261111-200659-30677
 PS_boton_continuar_3,27424278012,2026-12-15 15:23:55,20261215,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,2.0,,SES-20261215-152316-75989
 PS_boton_continuar_3,27425165319,2026-09-22 08:34:40,20260922,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,1.0,,SES-20260922-083346-95079
@@ -139125,6 +139168,7 @@ PS_boton_continuar_3,27431418326,2026-11-08 13:25:17,20261108,/siferesimplificad
 PS_boton_continuar_3,27431418326,2026-12-05 23:50:13,20261205,/siferesimplificada/impuestodeterminado,desktop,Windows,Edge,1,1.0,,SES-20261205-235001-87970
 PS_boton_continuar_3,27431559965,2026-11-02 22:12:22,20261102,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,4.0,,SES-20261102-220751-22614
 PS_boton_continuar_3,27431559965,2026-12-01 08:38:29,20261201,/siferesimplificada/impuestodeterminado,mobile,Android,Chrome,1,12.0,,SES-20261201-083247-81972
+PS_boton_continuar_3,27431559965,2027-01-01 16:55:11,20270101,/siferesimplificada/impuestodeterminado,mobile,Android,Chrome,1,16.0,,SES-20270101-165050-62280
 PS_boton_continuar_3,27431754806,2026-12-29 11:54:27,20261229,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261229-115412-19533
 PS_boton_continuar_3,27431806407,2026-12-18 09:54:24,20261218,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,3.0,,SES-20261218-095347-56289
 PS_boton_continuar_3,27431817492,2026-10-31 11:18:15,20261031,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,8.0,,SES-20261031-111740-31030
@@ -152011,6 +152055,7 @@ PS_boton_continuar_4,20080089938,2026-05-18 21:03:52,20260518,/siferesimplificad
 PS_boton_continuar_4,20080089938,2026-06-15 17:08:57,20260615,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20260615-170822-92323
 PS_boton_continuar_4,20080089938,2026-06-15 17:09:17,20260615,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,8.0,,SES-20260615-170822-92323
 PS_boton_continuar_4,20080089938,2026-08-16 21:30:17,20260816,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,44.0,,SES-20260816-212859-36410
+PS_boton_continuar_4,20080196432,2027-01-01 19:47:48,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,4.0,,SES-20270101-194701-86128
 PS_boton_continuar_4,20080199806,2026-08-04 07:45:16,20260804,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,8.0,,SES-20260804-074424-98508
 PS_boton_continuar_4,20080199806,2026-09-13 14:51:32,20260913,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,9.0,,SES-20260913-145032-12995
 PS_boton_continuar_4,20080199806,2026-10-08 12:35:52,20261008,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,6.0,,SES-20261008-123505-82421
@@ -152480,6 +152525,7 @@ PS_boton_continuar_4,20109637077,2026-10-18 22:24:09,20261018,/siferesimplificad
 PS_boton_continuar_4,20109637077,2026-10-19 12:18:43,20261019,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261019-121801-95942
 PS_boton_continuar_4,20109637077,2026-12-17 17:59:19,20261217,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261217-175823-73904
 PS_boton_continuar_4,20109638596,2026-10-12 10:37:27,20261012,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261012-103634-12506
+PS_boton_continuar_4,20109679381,2027-01-01 19:52:26,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20270101-195210-60934
 PS_boton_continuar_4,20109694909,2026-11-24 18:22:30,20261124,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,8.0,,SES-20261124-182126-88450
 PS_boton_continuar_4,20109762238,2026-12-15 14:45:51,20261215,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261215-144511-37988
 PS_boton_continuar_4,20109893251,2026-08-12 11:40:47,20260812,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20260812-114027-17026
@@ -153074,6 +153120,7 @@ PS_boton_continuar_4,20127517631,2026-10-15 22:34:49,20261015,/siferesimplificad
 PS_boton_continuar_4,20127517631,2026-11-13 12:24:03,20261113,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261113-122327-82038
 PS_boton_continuar_4,20127517631,2026-12-14 12:02:56,20261214,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261214-120210-48992
 PS_boton_continuar_4,20127534870,2026-12-15 22:54:21,20261215,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261215-225401-81075
+PS_boton_continuar_4,20127957135,2027-01-01 19:57:14,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20270101-195650-63981
 PS_boton_continuar_4,20128130765,2026-11-16 17:12:17,20261116,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261116-171139-62774
 PS_boton_continuar_4,20128130765,2026-12-15 12:52:12,20261215,/siferesimplificada/deducciones,desktop,Windows,Edge,1,0.0,,SES-20261215-125158-51640
 PS_boton_continuar_4,20128229192,2026-08-10 07:31:24,20260810,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,3.0,,SES-20260810-072128-40477
@@ -153366,6 +153413,7 @@ PS_boton_continuar_4,20137119847,2026-09-14 17:14:27,20260914,/siferesimplificad
 PS_boton_continuar_4,20137119847,2026-10-06 10:44:02,20261006,/siferesimplificada/deducciones,desktop,Windows,Edge,1,2.0,,SES-20261006-104343-76245
 PS_boton_continuar_4,20137119847,2026-11-13 16:34:42,20261113,/siferesimplificada/deducciones,desktop,Windows,Edge,1,2.0,,SES-20261113-163423-34924
 PS_boton_continuar_4,20137119847,2026-12-10 18:09:14,20261210,/siferesimplificada/deducciones,desktop,Windows,Edge,1,1.0,,SES-20261210-180831-25524
+PS_boton_continuar_4,20137119847,2027-01-01 16:08:58,20270101,/siferesimplificada/deducciones,desktop,Windows,Edge,1,1.0,,SES-20270101-160841-58125
 PS_boton_continuar_4,20137209765,2026-11-12 22:59:28,20261112,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261112-225907-98999
 PS_boton_continuar_4,20137209765,2026-12-10 16:22:06,20261210,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261210-161811-87637
 PS_boton_continuar_4,20137535247,2026-11-16 14:09:30,20261116,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261116-140829-61806
@@ -162353,6 +162401,7 @@ PS_boton_continuar_4,23171784743,2026-12-11 11:47:14,20261211,/siferesimplificad
 PS_boton_continuar_4,23172057144,2026-08-01 15:28:05,20260801,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20260801-152747-35811
 PS_boton_continuar_4,23172057144,2026-11-01 19:33:29,20261101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261101-193253-18741
 PS_boton_continuar_4,23172057144,2026-12-01 00:35:01,20261201,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,3.0,,SES-20261201-003428-17639
+PS_boton_continuar_4,23172057144,2027-01-01 20:11:49,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,4.0,,SES-20270101-201120-82667
 PS_boton_continuar_4,23173098944,2026-11-18 11:43:42,20261118,/siferesimplificada/deducciones,desktop,Windows,Edge,1,8.0,,SES-20261118-114207-21270
 PS_boton_continuar_4,23173098944,2026-12-15 11:30:38,20261215,/siferesimplificada/deducciones,desktop,Windows,Edge,1,2.0,,SES-20261215-112934-59631
 PS_boton_continuar_4,23173158149,2026-11-15 18:43:54,20261115,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261115-184344-12872
@@ -167423,6 +167472,7 @@ PS_boton_continuar_4,27208851212,2026-10-14 11:51:05,20261014,/siferesimplificad
 PS_boton_continuar_4,27208851212,2026-10-14 11:51:14,20261014,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261014-115029-80544
 PS_boton_continuar_4,27208914958,2026-11-08 14:40:28,20261108,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,23.0,,SES-20261108-143714-21916
 PS_boton_continuar_4,27208914958,2026-12-06 19:05:23,20261206,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,13.0,,SES-20261206-190402-32342
+PS_boton_continuar_4,27208914958,2027-01-01 16:49:18,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,10.0,,SES-20270101-164739-52660
 PS_boton_continuar_4,27209117415,2026-11-04 15:04:00,20261104,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,5.0,,SES-20261104-150315-12353
 PS_boton_continuar_4,27209117415,2026-12-07 20:41:27,20261207,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261207-204050-69230
 PS_boton_continuar_4,27209623035,2026-11-16 11:34:05,20261116,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261116-113344-60330
@@ -169079,6 +169129,7 @@ PS_boton_continuar_4,27271562484,2026-10-12 21:55:39,20261012,/siferesimplificad
 PS_boton_continuar_4,27271562484,2026-11-04 20:52:26,20261104,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,3.0,,SES-20261104-205149-63666
 PS_boton_continuar_4,27271674711,2026-11-02 13:44:57,20261102,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261102-134444-84040
 PS_boton_continuar_4,27271674711,2026-12-01 13:15:05,20261201,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261201-131452-99587
+PS_boton_continuar_4,27271674711,2027-01-01 14:07:00,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20270101-140636-24363
 PS_boton_continuar_4,27271827518,2026-12-02 13:21:28,20261202,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261202-132115-11007
 PS_boton_continuar_4,27271916227,2026-11-05 17:43:19,20261105,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261105-174312-18423
 PS_boton_continuar_4,27271916227,2026-12-14 06:03:02,20261214,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261214-060251-72395
@@ -171332,6 +171383,8 @@ PS_boton_continuar_4,27400205863,2026-11-02 14:31:26,20261102,/siferesimplificad
 PS_boton_continuar_4,27400205863,2026-11-02 14:31:55,20261102,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261102-143026-61827
 PS_boton_continuar_4,27400205863,2026-11-02 14:32:13,20261102,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_4,27400205863,2026-12-02 14:31:42,20261202,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261202-142851-31488
+PS_boton_continuar_4,27400205863,2027-01-01 20:18:44,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20270101-201811-87336
+PS_boton_continuar_4,27400205863,2027-01-01 20:19:07,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20270101-201811-87336
 PS_boton_continuar_4,27400215249,2026-11-14 12:20:10,20261114,/siferesimplificada/deducciones,desktop,Windows,Edge,1,22.0,,SES-20261114-121631-38404
 PS_boton_continuar_4,27400454189,2026-09-09 10:12:56,20260909,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,7.0,,SES-20260909-101205-61321
 PS_boton_continuar_4,27400454189,2026-10-13 10:26:38,20261013,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,3.0,,SES-20261013-102605-49042
@@ -171486,6 +171539,7 @@ PS_boton_continuar_4,27424184433,2026-09-03 12:08:30,20260903,/siferesimplificad
 PS_boton_continuar_4,27424184433,2026-10-03 15:05:22,20261003,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,2.0,,SES-20261003-150504-12810
 PS_boton_continuar_4,27424184433,2026-11-01 16:19:15,20261101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261101-161902-32410
 PS_boton_continuar_4,27424184433,2026-12-02 11:47:12,20261202,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20261202-114701-36469
+PS_boton_continuar_4,27424184433,2027-01-01 15:54:30,20270101,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,0.0,,SES-20270101-155250-99630
 PS_boton_continuar_4,27424278012,2026-11-11 20:09:30,20261111,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,21.0,,SES-20261111-200659-30677
 PS_boton_continuar_4,27424278012,2026-12-15 15:24:13,20261215,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,5.0,,SES-20261215-152316-75989
 PS_boton_continuar_4,27425165319,2026-09-22 08:34:46,20260922,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,5.0,,SES-20260922-083346-95079
@@ -171533,6 +171587,7 @@ PS_boton_continuar_4,27431418326,2026-11-08 13:25:19,20261108,/siferesimplificad
 PS_boton_continuar_4,27431418326,2026-12-05 23:50:14,20261205,/siferesimplificada/deducciones,desktop,Windows,Edge,1,0.0,,SES-20261205-235001-87970
 PS_boton_continuar_4,27431559965,2026-11-02 22:12:25,20261102,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261102-220751-22614
 PS_boton_continuar_4,27431559965,2026-12-01 08:38:34,20261201,/siferesimplificada/deducciones,mobile,Android,Chrome,1,3.0,,SES-20261201-083247-81972
+PS_boton_continuar_4,27431559965,2027-01-01 16:55:14,20270101,/siferesimplificada/deducciones,mobile,Android,Chrome,1,1.0,,SES-20270101-165050-62280
 PS_boton_continuar_4,27431754806,2026-12-29 11:54:32,20261229,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,3.0,,SES-20261229-115412-19533
 PS_boton_continuar_4,27431806407,2026-12-18 09:54:28,20261218,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,1.0,,SES-20261218-095347-56289
 PS_boton_continuar_4,27431817492,2026-10-31 11:18:29,20261031,/siferesimplificada/deducciones,desktop,Windows,Chrome,1,13.0,,SES-20261031-111740-31030
@@ -182848,6 +182903,7 @@ PS_boton_continuar_5,20079815528,2026-08-13 13:43:05,20260813,/siferesimplificad
 PS_boton_continuar_5,20080089938,2026-05-18 21:03:56,20260518,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,2.0,,SES-20260518-210304-25410
 PS_boton_continuar_5,20080089938,2026-06-15 17:09:19,20260615,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20260615-170822-92323
 PS_boton_continuar_5,20080089938,2026-08-16 21:30:19,20260816,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20260816-212859-36410
+PS_boton_continuar_5,20080196432,2027-01-01 19:47:56,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,7.0,,SES-20270101-194701-86128
 PS_boton_continuar_5,20080199806,2026-08-04 07:45:22,20260804,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,4.0,,SES-20260804-074424-98508
 PS_boton_continuar_5,20080199806,2026-09-13 14:51:40,20260913,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,7.0,,SES-20260913-145032-12995
 PS_boton_continuar_5,20080199806,2026-10-08 12:35:57,20261008,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,3.0,,SES-20261008-123505-82421
@@ -183283,6 +183339,7 @@ PS_boton_continuar_5,20109637077,2026-10-18 22:24:22,20261018,/siferesimplificad
 PS_boton_continuar_5,20109637077,2026-10-19 12:18:45,20261019,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261019-121801-95942
 PS_boton_continuar_5,20109637077,2026-12-17 17:59:20,20261217,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261217-175823-73904
 PS_boton_continuar_5,20109638596,2026-10-12 10:37:29,20261012,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261012-103634-12506
+PS_boton_continuar_5,20109679381,2027-01-01 19:52:29,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20270101-195210-60934
 PS_boton_continuar_5,20109694909,2026-11-24 18:22:33,20261124,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261124-182126-88450
 PS_boton_continuar_5,20109762238,2026-12-15 14:45:53,20261215,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261215-144511-37988
 PS_boton_continuar_5,20109893251,2026-08-12 11:40:50,20260812,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20260812-114027-17026
@@ -183837,6 +183894,7 @@ PS_boton_continuar_5,20127517631,2026-10-15 22:34:57,20261015,/siferesimplificad
 PS_boton_continuar_5,20127517631,2026-11-13 12:24:08,20261113,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,3.0,,SES-20261113-122327-82038
 PS_boton_continuar_5,20127517631,2026-12-14 12:02:58,20261214,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261214-120210-48992
 PS_boton_continuar_5,20127534870,2026-12-15 22:54:23,20261215,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261215-225401-81075
+PS_boton_continuar_5,20127957135,2027-01-01 19:57:16,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20270101-195650-63981
 PS_boton_continuar_5,20128130765,2026-11-16 17:12:25,20261116,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,6.0,,SES-20261116-171139-62774
 PS_boton_continuar_5,20128130765,2026-12-15 12:52:15,20261215,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,1.0,,SES-20261215-125158-51640
 PS_boton_continuar_5,20128229192,2026-08-10 07:31:31,20260810,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,5.0,,SES-20260810-072128-40477
@@ -184116,6 +184174,7 @@ PS_boton_continuar_5,20137119847,2026-09-14 17:14:29,20260914,/siferesimplificad
 PS_boton_continuar_5,20137119847,2026-10-06 10:44:04,20261006,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,1.0,,SES-20261006-104343-76245
 PS_boton_continuar_5,20137119847,2026-11-13 16:34:45,20261113,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,2.0,,SES-20261113-163423-34924
 PS_boton_continuar_5,20137119847,2026-12-10 18:09:17,20261210,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,1.0,,SES-20261210-180831-25524
+PS_boton_continuar_5,20137119847,2027-01-01 16:08:59,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,0.0,,SES-20270101-160841-58125
 PS_boton_continuar_5,20137209765,2026-11-12 22:59:30,20261112,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261112-225907-98999
 PS_boton_continuar_5,20137209765,2026-12-10 16:22:10,20261210,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,3.0,,SES-20261210-161811-87637
 PS_boton_continuar_5,20137535247,2026-11-16 14:09:47,20261116,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,9.0,,SES-20261116-140829-61806
@@ -192528,6 +192587,7 @@ PS_boton_continuar_5,23171784743,2026-12-11 11:47:15,20261211,/siferesimplificad
 PS_boton_continuar_5,23172057144,2026-08-01 15:28:07,20260801,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20260801-152747-35811
 PS_boton_continuar_5,23172057144,2026-11-01 19:33:33,20261101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261101-193253-18741
 PS_boton_continuar_5,23172057144,2026-12-01 00:35:03,20261201,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261201-003428-17639
+PS_boton_continuar_5,23172057144,2027-01-01 20:11:52,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20270101-201120-82667
 PS_boton_continuar_5,23173098944,2026-11-18 11:43:46,20261118,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,3.0,,SES-20261118-114207-21270
 PS_boton_continuar_5,23173098944,2026-12-15 11:30:41,20261215,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,2.0,,SES-20261215-112934-59631
 PS_boton_continuar_5,23173158149,2026-11-15 18:43:57,20261115,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261115-184344-12872
@@ -197294,6 +197354,7 @@ PS_boton_continuar_5,27208458693,2026-12-14 13:35:57,20261214,/siferesimplificad
 PS_boton_continuar_5,27208851212,2026-10-14 11:51:15,20261014,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261014-115029-80544
 PS_boton_continuar_5,27208914958,2026-11-08 14:40:34,20261108,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,5.0,,SES-20261108-143714-21916
 PS_boton_continuar_5,27208914958,2026-12-06 19:05:34,20261206,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,9.0,,SES-20261206-190402-32342
+PS_boton_continuar_5,27208914958,2027-01-01 16:49:54,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,30.0,,SES-20270101-164739-52660
 PS_boton_continuar_5,27209117415,2026-11-04 15:04:10,20261104,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,8.0,,SES-20261104-150315-12353
 PS_boton_continuar_5,27209117415,2026-12-07 20:41:33,20261207,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,4.0,,SES-20261207-204050-69230
 PS_boton_continuar_5,27209623035,2026-11-16 11:34:08,20261116,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261116-113344-60330
@@ -198842,6 +198903,7 @@ PS_boton_continuar_5,27271562484,2026-10-12 21:55:40,20261012,/siferesimplificad
 PS_boton_continuar_5,27271562484,2026-11-04 20:52:29,20261104,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261104-205149-63666
 PS_boton_continuar_5,27271674711,2026-11-02 13:44:58,20261102,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261102-134444-84040
 PS_boton_continuar_5,27271674711,2026-12-01 13:15:07,20261201,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261201-131452-99587
+PS_boton_continuar_5,27271674711,2027-01-01 14:07:01,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20270101-140636-24363
 PS_boton_continuar_5,27271827518,2026-12-02 13:21:30,20261202,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261202-132115-11007
 PS_boton_continuar_5,27271916227,2026-11-05 17:43:23,20261105,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261105-174312-18423
 PS_boton_continuar_5,27271916227,2026-12-14 06:03:03,20261214,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261214-060251-72395
@@ -200964,6 +201026,8 @@ PS_boton_continuar_5,27400205863,2026-11-02 14:31:30,20261102,/siferesimplificad
 PS_boton_continuar_5,27400205863,2026-11-02 14:31:56,20261102,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_5,27400205863,2026-11-02 14:32:13,20261102,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261102-143026-61827
 PS_boton_continuar_5,27400205863,2026-12-02 14:31:45,20261202,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261202-142851-31488
+PS_boton_continuar_5,27400205863,2027-01-01 20:18:49,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,4.0,,SES-20270101-201811-87336
+PS_boton_continuar_5,27400205863,2027-01-01 20:19:08,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20270101-201811-87336
 PS_boton_continuar_5,27400215249,2026-11-14 12:20:19,20261114,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,7.0,,SES-20261114-121631-38404
 PS_boton_continuar_5,27400454189,2026-09-09 10:13:01,20260909,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,3.0,,SES-20260909-101205-61321
 PS_boton_continuar_5,27400454189,2026-10-13 10:26:41,20261013,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,2.0,,SES-20261013-102605-49042
@@ -201113,6 +201177,7 @@ PS_boton_continuar_5,27424184433,2026-09-03 12:08:32,20260903,/siferesimplificad
 PS_boton_continuar_5,27424184433,2026-10-03 15:05:25,20261003,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,1.0,,SES-20261003-150504-12810
 PS_boton_continuar_5,27424184433,2026-11-01 16:19:17,20261101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261101-161902-32410
 PS_boton_continuar_5,27424184433,2026-12-02 11:47:13,20261202,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261202-114701-36469
+PS_boton_continuar_5,27424184433,2027-01-01 15:54:32,20270101,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20270101-155250-99630
 PS_boton_continuar_5,27424278012,2026-11-11 20:09:53,20261111,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,6.0,,SES-20261111-200659-30677
 PS_boton_continuar_5,27424278012,2026-12-15 15:24:15,20261215,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261215-152316-75989
 PS_boton_continuar_5,27425165319,2026-09-22 08:34:48,20260922,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20260922-083346-95079
@@ -201158,6 +201223,7 @@ PS_boton_continuar_5,27431418326,2026-11-08 13:25:25,20261108,/siferesimplificad
 PS_boton_continuar_5,27431418326,2026-12-05 23:50:16,20261205,/siferesimplificada/debitoscreditos,desktop,Windows,Edge,1,0.0,,SES-20261205-235001-87970
 PS_boton_continuar_5,27431559965,2026-11-02 22:12:27,20261102,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261102-220751-22614
 PS_boton_continuar_5,27431559965,2026-12-01 08:38:36,20261201,/siferesimplificada/debitoscreditos,mobile,Android,Chrome,1,0.0,,SES-20261201-083247-81972
+PS_boton_continuar_5,27431559965,2027-01-01 16:55:16,20270101,/siferesimplificada/debitoscreditos,mobile,Android,Chrome,1,1.0,,SES-20270101-165050-62280
 PS_boton_continuar_5,27431754806,2026-12-29 11:54:33,20261229,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261229-115412-19533
 PS_boton_continuar_5,27431806407,2026-12-18 09:54:30,20261218,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,0.0,,SES-20261218-095347-56289
 PS_boton_continuar_5,27431817492,2026-10-31 11:18:34,20261031,/siferesimplificada/debitoscreditos,desktop,Windows,Chrome,1,3.0,,SES-20261031-111740-31030
@@ -217403,6 +217469,8 @@ PS_boton_generar_volante_de_pago,23172057144,2026-08-01 15:28:34,20260801,/sifer
 PS_boton_generar_volante_de_pago,23172057144,2026-11-01 19:33:43,20261101,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20261101-193253-18741
 PS_boton_generar_volante_de_pago,23172057144,2026-12-01 00:35:08,20261201,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,1.0,,SES-20261201-003428-17639
 PS_boton_generar_volante_de_pago,23172057144,2026-12-01 00:35:11,20261201,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20261201-003428-17639
+PS_boton_generar_volante_de_pago,23172057144,2027-01-01 20:12:01,20270101,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20270101-201120-82667
+PS_boton_generar_volante_de_pago,23172057144,2027-01-01 20:12:05,20270101,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20270101-201120-82667
 PS_boton_generar_volante_de_pago,23173266669,2026-05-14 12:59:33,20260514,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,6.0,,SES-20260514-125654-51145
 PS_boton_generar_volante_de_pago,23173601344,2026-08-05 08:14:41,20260805,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20260805-081317-83107
 PS_boton_generar_volante_de_pago,23173601344,2026-09-02 11:59:25,20260902,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,5.0,,SES-20260902-115756-20871
@@ -218816,6 +218884,7 @@ PS_boton_generar_volante_de_pago,27208307814,2026-08-11 11:48:34,20260811,/sifer
 PS_boton_generar_volante_de_pago,27208323704,2026-11-06 15:18:28,20261106,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,2.0,,SES-20261106-151636-26802
 PS_boton_generar_volante_de_pago,27208914958,2026-11-08 14:42:10,20261108,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,29.0,,SES-20261108-143714-21916
 PS_boton_generar_volante_de_pago,27208914958,2026-12-06 19:06:04,20261206,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,2.0,,SES-20261206-190402-32342
+PS_boton_generar_volante_de_pago,27208914958,2027-01-01 16:50:32,20270101,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,9.0,,SES-20270101-164739-52660
 PS_boton_generar_volante_de_pago,27209874690,2026-06-11 08:03:54,20260611,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,1.0,,SES-20260611-080232-72159
 PS_boton_generar_volante_de_pago,27209874690,2026-06-11 08:04:04,20260611,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20260611-080232-72159
 PS_boton_generar_volante_de_pago,27209874690,2026-07-15 09:03:57,20260715,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,2.0,,SES-20260715-090212-16219
@@ -219841,6 +219910,7 @@ PS_boton_generar_volante_de_pago,27431418326,2026-10-06 16:10:27,20261006,/sifer
 PS_boton_generar_volante_de_pago,27431418326,2026-11-08 13:25:38,20261108,/siferesimplificada/generarpago,desktop,Windows,Edge,1,3.0,,SES-20261108-132501-34979
 PS_boton_generar_volante_de_pago,27431418326,2026-12-05 23:50:24,20261205,/siferesimplificada/generarpago,desktop,Windows,Edge,1,2.0,,SES-20261205-235001-87970
 PS_boton_generar_volante_de_pago,27431559965,2026-12-01 08:41:19,20261201,/siferesimplificada/generarpago,mobile,Android,Chrome,1,7.0,,SES-20261201-083247-81972
+PS_boton_generar_volante_de_pago,27431559965,2027-01-01 16:55:56,20270101,/siferesimplificada/generarpago,mobile,Android,Chrome,1,4.0,,SES-20270101-165050-62280
 PS_boton_generar_volante_de_pago,27431817492,2026-10-31 11:19:00,20261031,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,5.0,,SES-20261031-111740-31030
 PS_boton_generar_volante_de_pago,(invalido),2026-11-12 11:32:30,20261112,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,3.0,,SES-20261112-112829-94837
 PS_boton_generar_volante_de_pago,27433674001,2026-06-10 09:49:40,20260610,/siferesimplificada/generarpago,desktop,Windows,Chrome,1,5.0,,SES-20260610-094847-26919
@@ -222370,6 +222440,7 @@ PS_boton_guardar_borrador_y_salir,27396303499,2026-08-19 19:04:54,20260819,/sife
 PS_boton_guardar_borrador_y_salir,27396469192,2026-10-15 07:51:36,20261015,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,127.0,,SES-20261015-074835-98610
 PS_boton_guardar_borrador_y_salir,27396469192,2026-10-15 07:52:36,20261015,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,31.0,,SES-20261015-074835-98610
 PS_boton_guardar_borrador_y_salir,27400205863,2026-11-02 14:32:01,20261102,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20261102-143026-61827
+PS_boton_guardar_borrador_y_salir,27400205863,2027-01-01 20:18:56,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20270101-201811-87336
 PS_boton_guardar_borrador_y_salir,27402184014,2026-11-17 18:11:23,20261117,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,16.0,,SES-20261117-181031-28698
 PS_boton_guardar_borrador_y_salir,27402489583,2026-05-15 11:00:12,20260515,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,14.0,,SES-20260515-105907-90209
 PS_boton_guardar_borrador_y_salir,27403061072,2026-10-14 15:54:45,20261014,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,17.0,,SES-20261014-155414-74534
@@ -228757,6 +228828,7 @@ PS_boton_ir_dj_mensual_normal,20137119847,2026-09-14 17:13:46,20260914,/siferesi
 PS_boton_ir_dj_mensual_normal,20137119847,2026-10-06 10:43:48,20261006,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,0.0,,SES-20261006-104343-76245
 PS_boton_ir_dj_mensual_normal,20137119847,2026-11-13 16:34:29,20261113,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,0.0,,SES-20261113-163423-34924
 PS_boton_ir_dj_mensual_normal,20137119847,2026-12-10 18:08:53,20261210,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,0.0,,SES-20261210-180831-25524
+PS_boton_ir_dj_mensual_normal,20137119847,2027-01-01 16:08:44,20270101,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,0.0,,SES-20270101-160841-58125
 PS_boton_ir_dj_mensual_normal,20137396670,2026-12-12 10:55:14,20261212,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261212-105432-21814
 PS_boton_ir_dj_mensual_normal,20137895545,2026-10-26 09:04:48,20261026,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,0.0,,SES-20261026-090352-13780
 PS_boton_ir_dj_mensual_normal,20137972396,2026-10-15 08:23:31,20261015,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,2.0,,SES-20261015-082130-81216
@@ -232247,6 +232319,7 @@ PS_boton_ir_dj_mensual_normal,23171100399,2026-09-17 10:20:54,20260917,/siferesi
 PS_boton_ir_dj_mensual_normal,23171750989,2026-12-10 11:16:00,20261210,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20261210-111540-78574
 PS_boton_ir_dj_mensual_normal,23171784743,2026-12-11 11:44:57,20261211,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,14.0,,SES-20261211-114150-47433
 PS_boton_ir_dj_mensual_normal,23172057144,2026-08-01 15:27:52,20260801,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20260801-152747-35811
+PS_boton_ir_dj_mensual_normal,23172057144,2027-01-01 20:11:30,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20270101-201120-82667
 PS_boton_ir_dj_mensual_normal,23173601344,2026-12-02 16:04:26,20261202,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20261202-160324-59846
 PS_boton_ir_dj_mensual_normal,23173603509,2026-08-13 13:18:49,20260813,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,3.0,,SES-20260813-130731-50151
 PS_boton_ir_dj_mensual_normal,23174827109,2026-08-19 18:23:41,20260819,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,0.0,,SES-20260819-182324-81289
@@ -240476,6 +240549,7 @@ PS_boton_ir_listado_ddjj,20137119847,2026-09-14 17:13:46,20260914,/siferesimplif
 PS_boton_ir_listado_ddjj,20137119847,2026-10-06 10:43:48,20261006,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,1.0,,SES-20261006-104343-76245
 PS_boton_ir_listado_ddjj,20137119847,2026-11-13 16:34:29,20261113,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,2.0,,SES-20261113-163423-34924
 PS_boton_ir_listado_ddjj,20137119847,2026-12-10 18:08:53,20261210,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,2.0,,SES-20261210-180831-25524
+PS_boton_ir_listado_ddjj,20137119847,2027-01-01 16:08:44,20270101,/siferesimplificada/baseimponible,desktop,Windows,Edge,1,0.0,,SES-20270101-160841-58125
 PS_boton_ir_listado_ddjj,20137396670,2026-12-12 10:55:14,20261212,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,9.0,,SES-20261212-105432-21814
 PS_boton_ir_listado_ddjj,20137461340,2026-11-15 19:33:04,20261115,/siferesimplificada/datosnivelpais,desktop,Windows,Firefox,1,11.0,,SES-20261115-193251-70397
 PS_boton_ir_listado_ddjj,20137895545,2026-10-26 09:04:48,20261026,/siferesimplificada/impuestodeterminado,desktop,Windows,Chrome,1,30.0,,SES-20261026-090352-13780
@@ -243468,6 +243542,7 @@ PS_boton_ir_listado_ddjj,23171100399,2026-09-17 10:20:14,20260917,/siferesimplif
 PS_boton_ir_listado_ddjj,23171100399,2026-09-17 10:20:54,20260917,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,8.0,,SES-20260917-102002-86334
 PS_boton_ir_listado_ddjj,23171750989,2026-12-10 11:16:00,20261210,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,7.0,,SES-20261210-111540-78574
 PS_boton_ir_listado_ddjj,23172057144,2026-08-01 15:27:52,20260801,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20260801-152747-35811
+PS_boton_ir_listado_ddjj,23172057144,2027-01-01 20:11:30,20270101,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,1.0,,SES-20270101-201120-82667
 PS_boton_ir_listado_ddjj,23173601344,2026-12-02 16:04:26,20261202,/siferesimplificada/baseimponible,desktop,Windows,Chrome,1,0.0,,SES-20261202-160324-59846
 PS_boton_ir_listado_ddjj,23173603509,2026-08-13 13:08:03,20260813,/siferesimplificada/datosnivelpais,desktop,Windows,Chrome,1,9.0,,SES-20260813-130731-50151
 PS_boton_ir_listado_ddjj,23174827109,2026-08-19 18:23:41,20260819,/siferesimplificada/baseimponibledetalle,desktop,Windows,Chrome,1,2.0,,SES-20260819-182324-81289
@@ -252993,6 +253068,7 @@ PS_boton_presentar_y_generar_pago,23171750989,2026-12-10 11:17:36,20261210,/sife
 PS_boton_presentar_y_generar_pago,23172057144,2026-08-01 15:28:14,20260801,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20260801-152747-35811
 PS_boton_presentar_y_generar_pago,23172057144,2026-11-01 19:33:39,20261101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20261101-193253-18741
 PS_boton_presentar_y_generar_pago,23172057144,2026-12-01 00:35:05,20261201,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20261201-003428-17639
+PS_boton_presentar_y_generar_pago,23172057144,2027-01-01 20:11:57,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20270101-201120-82667
 PS_boton_presentar_y_generar_pago,23173266669,2026-05-14 12:59:25,20260514,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,7.0,,SES-20260514-125654-51145
 PS_boton_presentar_y_generar_pago,23173601344,2026-08-05 08:14:36,20260805,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,9.0,,SES-20260805-081317-83107
 PS_boton_presentar_y_generar_pago,23173601344,2026-09-02 11:59:19,20260902,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,21.0,,SES-20260902-115756-20871
@@ -254471,6 +254547,7 @@ PS_boton_presentar_y_generar_pago,27208307814,2026-08-11 11:48:26,20260811,/sife
 PS_boton_presentar_y_generar_pago,27208323704,2026-11-06 15:18:25,20261106,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261106-151636-26802
 PS_boton_presentar_y_generar_pago,27208914958,2026-11-08 14:41:39,20261108,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,63.0,,SES-20261108-143714-21916
 PS_boton_presentar_y_generar_pago,27208914958,2026-12-06 19:06:00,20261206,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,19.0,,SES-20261206-190402-32342
+PS_boton_presentar_y_generar_pago,27208914958,2027-01-01 16:50:21,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,25.0,,SES-20270101-164739-52660
 PS_boton_presentar_y_generar_pago,27209623035,2026-11-16 11:34:11,20261116,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,2.0,,SES-20261116-113344-60330
 PS_boton_presentar_y_generar_pago,27209874690,2026-06-11 08:03:51,20260611,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20260611-080232-72159
 PS_boton_presentar_y_generar_pago,27209874690,2026-07-15 09:03:53,20260715,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,19.0,,SES-20260715-090212-16219
@@ -255588,6 +255665,7 @@ PS_boton_presentar_y_generar_pago,27431418326,2026-10-06 16:10:22,20261006,/sife
 PS_boton_presentar_y_generar_pago,27431418326,2026-11-08 13:25:33,20261108,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,6.0,,SES-20261108-132501-34979
 PS_boton_presentar_y_generar_pago,27431418326,2026-12-05 23:50:21,20261205,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,3.0,,SES-20261205-235001-87970
 PS_boton_presentar_y_generar_pago,27431559965,2026-12-01 08:40:02,20261201,/siferesimplificada/finalizardj,mobile,Android,Chrome,1,26.0,,SES-20261201-083247-81972
+PS_boton_presentar_y_generar_pago,27431559965,2027-01-01 16:55:50,20270101,/siferesimplificada/finalizardj,mobile,Android,Chrome,1,21.0,,SES-20270101-165050-62280
 PS_boton_presentar_y_generar_pago,27431817492,2026-10-31 11:18:53,20261031,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,18.0,,SES-20261031-111740-31030
 PS_boton_presentar_y_generar_pago,(invalido),2026-11-12 11:32:25,20261112,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,7.0,,SES-20261112-112829-94837
 PS_boton_presentar_y_generar_pago,27433674001,2026-08-10 08:44:31,20260810,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20260810-084318-53949
@@ -259155,6 +259233,7 @@ PS_boton_presentar_y_salir,20079792285,2026-08-19 10:12:42,20260819,/siferesimpl
 PS_boton_presentar_y_salir,20079800016,2026-06-17 11:58:32,20260617,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,7.0,,SES-20260617-115746-59720
 PS_boton_presentar_y_salir,20079815528,2026-06-16 18:15:20,20260616,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,17.0,,SES-20260616-180953-42539
 PS_boton_presentar_y_salir,20079815528,2026-08-13 13:43:07,20260813,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20260813-134156-34920
+PS_boton_presentar_y_salir,20080196432,2027-01-01 19:48:12,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,15.0,,SES-20270101-194701-86128
 PS_boton_presentar_y_salir,20080199806,2026-08-04 07:45:29,20260804,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20260804-074424-98508
 PS_boton_presentar_y_salir,20080199806,2026-08-04 07:45:51,20260804,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,3.0,,SES-20260804-074424-98508
 PS_boton_presentar_y_salir,20080199806,2026-10-08 12:36:10,20261008,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,12.0,,SES-20261008-123505-82421
@@ -259371,6 +259450,7 @@ PS_boton_presentar_y_salir,20109497372,2026-11-17 13:13:51,20261117,/siferesimpl
 PS_boton_presentar_y_salir,20109638596,2026-10-12 10:37:34,20261012,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20261012-103634-12506
 PS_boton_presentar_y_salir,20109638596,2026-10-12 10:37:48,20261012,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20261012-103634-12506
 PS_boton_presentar_y_salir,20109638596,2026-10-12 10:38:05,20261012,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,12.0,,SES-20261012-103634-12506
+PS_boton_presentar_y_salir,20109679381,2027-01-01 19:52:31,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20270101-195210-60934
 PS_boton_presentar_y_salir,20109893251,2026-08-12 11:41:01,20260812,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20260812-114027-17026
 PS_boton_presentar_y_salir,20109893251,2026-09-11 11:04:28,20260911,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20260911-110244-24274
 PS_boton_presentar_y_salir,20109893251,2026-09-11 11:05:11,20260911,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20260911-110244-24274
@@ -259661,6 +259741,7 @@ PS_boton_presentar_y_salir,20127484717,2026-06-10 09:52:17,20260610,/siferesimpl
 PS_boton_presentar_y_salir,20127484717,2026-07-13 16:00:12,20260713,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,11.0,,SES-20260713-155903-91903
 PS_boton_presentar_y_salir,20127517631,2026-10-15 22:35:11,20261015,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,12.0,,SES-20261015-223425-90285
 PS_boton_presentar_y_salir,20127534870,2026-12-15 22:54:28,20261215,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20261215-225401-81075
+PS_boton_presentar_y_salir,20127957135,2027-01-01 19:57:18,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20270101-195650-63981
 PS_boton_presentar_y_salir,20128130765,2026-11-16 17:12:29,20261116,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,2.0,,SES-20261116-171139-62774
 PS_boton_presentar_y_salir,20128130765,2026-12-15 12:52:18,20261215,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,2.0,,SES-20261215-125158-51640
 PS_boton_presentar_y_salir,20128229192,2026-08-10 07:32:53,20260810,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,80.0,,SES-20260810-072128-40477
@@ -259826,6 +259907,7 @@ PS_boton_presentar_y_salir,20137119847,2026-09-14 17:14:34,20260914,/siferesimpl
 PS_boton_presentar_y_salir,20137119847,2026-10-06 10:44:11,20261006,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,5.0,,SES-20261006-104343-76245
 PS_boton_presentar_y_salir,20137119847,2026-11-13 16:34:49,20261113,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,2.0,,SES-20261113-163423-34924
 PS_boton_presentar_y_salir,20137119847,2026-12-10 18:09:23,20261210,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,4.0,,SES-20261210-180831-25524
+PS_boton_presentar_y_salir,20137119847,2027-01-01 16:09:03,20270101,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,2.0,,SES-20270101-160841-58125
 PS_boton_presentar_y_salir,20137209765,2026-11-12 22:59:32,20261112,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261112-225907-98999
 PS_boton_presentar_y_salir,20137209765,2026-12-10 16:22:15,20261210,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,3.0,,SES-20261210-161811-87637
 PS_boton_presentar_y_salir,20137535247,2026-11-16 14:10:12,20261116,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,12.0,,SES-20261116-140829-61806
@@ -268443,6 +268525,7 @@ PS_boton_presentar_y_salir,27271130703,2026-12-04 12:13:44,20261204,/siferesimpl
 PS_boton_presentar_y_salir,27271562484,2026-11-04 20:52:34,20261104,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,3.0,,SES-20261104-205149-63666
 PS_boton_presentar_y_salir,27271674711,2026-11-02 13:45:00,20261102,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20261102-134444-84040
 PS_boton_presentar_y_salir,27271674711,2026-12-01 13:15:09,20261201,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261201-131452-99587
+PS_boton_presentar_y_salir,27271674711,2027-01-01 14:07:03,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20270101-140636-24363
 PS_boton_presentar_y_salir,27271827518,2026-12-02 13:21:57,20261202,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,11.0,,SES-20261202-132115-11007
 PS_boton_presentar_y_salir,27271916227,2026-11-05 17:43:29,20261105,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20261105-174312-18423
 PS_boton_presentar_y_salir,27271916227,2026-12-14 06:03:05,20261214,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261214-060251-72395
@@ -269681,6 +269764,7 @@ PS_boton_presentar_y_salir,27399219154,2026-12-12 09:22:30,20261212,/siferesimpl
 PS_boton_presentar_y_salir,27400062825,2026-12-14 12:37:38,20261214,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261214-123724-21026
 PS_boton_presentar_y_salir,27400113446,2026-07-24 16:38:43,20260724,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20260724-163751-94958
 PS_boton_presentar_y_salir,27400113446,2026-08-27 18:02:04,20260827,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20260827-180116-81212
+PS_boton_presentar_y_salir,27400205863,2027-01-01 20:19:10,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20270101-201811-87336
 PS_boton_presentar_y_salir,27400215249,2026-11-14 12:20:26,20261114,/siferesimplificada/finalizardj,desktop,Windows,Edge,1,6.0,,SES-20261114-121631-38404
 PS_boton_presentar_y_salir,27400454189,2026-09-09 10:13:16,20260909,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,14.0,,SES-20260909-101205-61321
 PS_boton_presentar_y_salir,27400454189,2026-10-13 10:26:48,20261013,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,5.0,,SES-20261013-102605-49042
@@ -269802,6 +269886,7 @@ PS_boton_presentar_y_salir,27424184433,2026-09-03 12:08:34,20260903,/siferesimpl
 PS_boton_presentar_y_salir,27424184433,2026-10-03 15:05:30,20261003,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,4.0,,SES-20261003-150504-12810
 PS_boton_presentar_y_salir,27424184433,2026-11-01 16:19:19,20261101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261101-161902-32410
 PS_boton_presentar_y_salir,27424184433,2026-12-02 11:47:15,20261202,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20261202-114701-36469
+PS_boton_presentar_y_salir,27424184433,2027-01-01 15:54:37,20270101,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,3.0,,SES-20270101-155250-99630
 PS_boton_presentar_y_salir,27426533044,2026-08-12 21:51:13,20260812,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20260812-215049-76590
 PS_boton_presentar_y_salir,27426533044,2026-08-12 21:51:14,20260812,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,0.0,,SES-20260812-215049-76590
 PS_boton_presentar_y_salir,27426533044,2026-09-05 20:41:50,20260905,/siferesimplificada/finalizardj,desktop,Windows,Chrome,1,1.0,,SES-20260905-204139-98423
